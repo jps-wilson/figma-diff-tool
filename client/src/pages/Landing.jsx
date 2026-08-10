@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { API_BASE } from "../api";
 import "./Landing.css";
 import PageShell from "../components/PageShell";
@@ -26,6 +27,10 @@ function Landing() {
         </a>
 
         <p className='caption'>takes 8 seconds</p>
+
+        <Link to='/about' className='learn-more-link'>
+          How it works →
+        </Link>
       </section>
     </PageShell>
   );

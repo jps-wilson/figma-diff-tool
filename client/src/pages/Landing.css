@@ -46,32 +46,45 @@
   margin-top: var(--s-3);
 }
 
+.learn-more-link {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--stone);
+  text-decoration: none;
+  margin-top: var(--s-6);
+}
+
+.learn-more-link:hover {
+  color: var(--ember);
+}
+
 /* RESPONSIVE BREAKPOINTS */
 @media (max-width: 1024px) {
-    .landing .wordmark-area {
-        margin-bottom: 80px;
-    }
-    
-    .headline {
-        font-size: 80px;
-    }
-    
-    .subhead {
-        font-size: 18px;
-    }
+  .landing .wordmark-area {
+    margin-bottom: 80px;
+  }
+
+  .headline {
+    font-size: 80px;
+  }
+
+  .subhead {
+    font-size: 18px;
+  }
 }
 
 @media (max-width: 768px) {
-    .landing .wordmark-area {
-        margin-bottom: 48px;
-    }
-    
-    .headline {
-        font-size: 56px;
-    }
-    
-    .subhead {
-        font-size: 16px;
-        max-width: 100%;
-    }
+  .landing .wordmark-area {
+    margin-bottom: 48px;
+  }
+
+  .headline {
+    font-size: 56px;
+  }
+
+  .subhead {
+    font-size: 16px;
+    max-width: 100%;
+  }
 }

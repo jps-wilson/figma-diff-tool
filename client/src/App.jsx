@@ -1,6 +1,7 @@
 import ProtectedRoute from "./components/ProtectedRoute";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Landing from "./pages/Landing";
+import About from "./pages/About";
 import Paste from "./pages/Paste";
 import Versions from "./pages/Versions";
 import Changelog from "./pages/Changelog";
@@ -11,6 +12,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path='/' element={<Landing />} />
+        <Route path='/about' element={<About />} />
         <Route
           path='/paste'
           element={
